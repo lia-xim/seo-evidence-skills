@@ -1,0 +1,16 @@
+{
+  "name": "seo-evidence-skills",
+  "owner": {
+    "name": "Crawl Foundry"
+  },
+  "description": "Evidence-graded SEO knowledge and skills for AI agents.",
+  "plugins": [
+    {
+      "name": "seo-evidence-skills",
+      "source": "./",
+      "description": "Evidence-graded SEO knowledge base and eleven SEO skills that work with any data source.",
+      "category": "marketing",
+      "tags": ["seo", "geo", "search-console"]
+    }
+  ]
+}

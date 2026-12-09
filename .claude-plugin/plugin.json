@@ -1,0 +1,13 @@
+{
+  "name": "seo-evidence-skills",
+  "displayName": "SEO Evidence Skills",
+  "version": "1.0.0",
+  "description": "Evidence-graded SEO knowledge and skills for AI agents: 16 topics with dated sources and an evidence tier on every rule, plus skills for opportunity sizing, traffic drops, audits, content, titles, links, AI search, local and international SEO, experiments and reviews.",
+  "author": {
+    "name": "Crawl Foundry"
+  },
+  "homepage": "https://github.com/lia-xim/seo-evidence-skills",
+  "repository": "https://github.com/lia-xim/seo-evidence-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["seo", "search-console", "geo", "ai-search", "content", "link-building", "agent-skills"]
+}
