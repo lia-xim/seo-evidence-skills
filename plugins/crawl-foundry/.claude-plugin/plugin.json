@@ -1,0 +1,31 @@
+{
+  "name": "crawl-foundry-seo-agent",
+  "displayName": "Crawl Foundry SEO Agent",
+  "version": "1.13.0",
+  "description": "Runs your SEO as a standing agent on Crawl Foundry: a conductor plans weekly, a watcher checks daily with free reads, a maker carries out one work item per run and a reviewer audits the week. The roles apply the general seo-evidence-skills. Crawl Foundry enforces mode, caps and approvals. Needs a Crawl Foundry account and its MCP connector.",
+  "author": {
+    "name": "Crawl Foundry",
+    "url": "https://crawlfoundry.com"
+  },
+  "homepage": "https://crawlfoundry.com/learning-center/seo-with-ai-agents",
+  "privacyPolicyUrl": "https://crawlfoundry.com/privacy",
+  "keywords": [
+    "seo",
+    "mcp",
+    "agent",
+    "crawl-foundry"
+  ],
+  "userConfig": {
+    "workspace": {
+      "type": "string",
+      "title": "Crawl Foundry workspace ID",
+      "description": "The workspace this agent works in, for example ws_ab12cd34ef56. Copy it from Crawl Foundry under Agent, MCP & API, Set up.",
+      "required": true
+    }
+  },
+  "repository": "https://github.com/lia-xim/seo-evidence-skills",
+  "license": "CC-BY-4.0",
+  "dependencies": [
+    "seo-evidence-skills"
+  ]
+}

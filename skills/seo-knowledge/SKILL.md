@@ -1,10 +1,10 @@
 ---
 name: seo-knowledge
-description: Evidence-graded SEO knowledge base with 16 topics, about 1,200 dated sources and a tier from A (Google states it) to D (one person's opinion) on every rule. Use before any SEO decision, recommendation or audit, to look up what Google says, what tests and practitioners show, where the two disagree, and which tactics are grey or black. Other seo-* skills read their topics from here.
+description: Evidence-graded SEO knowledge base with 16 topics, about 1,240 rules with stable IDs, about 1,300 dated sources and a tier from A (Google states it) to D (one person's opinion) on every rule. Use before any SEO decision, recommendation or audit, to look up what Google says, what tests and practitioners show, where the two disagree, and which tactics are grey or black. Other seo-* skills read their topics from here.
 license: CC-BY-4.0
 metadata:
-  last_reviewed: "2026-12-06"
-  version: "1.0.0"
+  last_reviewed: "2026-12-09"
+  version: "2.0.0"
 ---
 
 # SEO knowledge
@@ -18,8 +18,10 @@ then rules, then disputes, then a source table.
 
 ## Evidence tiers
 
-Every rule ends with one tag such as `[C; S4, S9]`: the tier, then the sources in the
-topic's source table. The tier says what kind of evidence stands behind a rule, not how
+Every rule starts with a stable ID such as `CAN-014` and ends with one tag such as
+`[C; S4, S9]`: the tier, then the sources in the topic's source table. The ID prefix
+names the topic (see the table at the end). Task skills list the rule IDs they apply,
+so you can look up the evidence behind every step. The tier says what kind of evidence stands behind a rule, not how
 true it is.
 
 - **A**: Google says so in its documentation or an official statement. Write it as
@@ -45,9 +47,9 @@ How to weigh them:
   the site. Work that rests on D alone is a test, not a recommendation.
 - Several videos of one channel count as one source. A claim that sells the speaker's
   course, tool or service weighs less.
-- When you recommend something, name the topic and the tier, for example
-  "titles-and-snippets, tier C: rewrite when CTR is below the site's own curve". For a
-  disputed question name both, for example "A and C, disputed".
+- When you recommend something, name the topic, the rule ID and the tier, for example
+  "titles-and-snippets, TTL-012, tier C". For a disputed question name both, for
+  example "A and C, disputed".
 - Every topic has a `last_reviewed` date. When it is more than 60 days old, treat its
   A and B rules as possibly outdated in fast-moving areas (AI search, rich results,
   spam policies) and check the cited Google page before you rely on it.
@@ -85,17 +87,33 @@ How to weigh them:
 | [local-and-international](references/local-and-international.md) | the site is a local business or serves several countries or languages |
 | [measurement-and-experiments](references/measurement-and-experiments.md) | you set a baseline, plan a verification, run a test or judge a result |
 | [algorithm-updates-log](references/algorithm-updates-log.md) | traffic moved, or before you judge a before/after window |
+| [update-policy](references/update-policy.md) | you need the full rules for tiers, review rhythm and the entry format |
 
 ## File format
 
 Each topic file starts with a header between `---` lines: `topic`, `title`, `summary`
 and `last_reviewed` (`YYYY-MM-DD`). The body holds the rules. Every rule is one bullet
-that ends with exactly one tag `[<tier>; S<n>, ...]`. The `## Sources` table at the end
-lists each source with its kind, the tiers it supports, its date, title, publisher or
-channel, and link. Video links carry the timestamp of the cited passage.
+that starts with its ID and ends with exactly one tag `[<tier>; S<n>, ...]` with at
+least one source. The `## Sources` table at the end lists each source with its kind,
+the tiers it supports, its date, title, publisher or channel, and link. Video links
+carry the timestamp of the cited passage.
 
 Source kinds limit the tier: an `official` source can carry A, a `study` source B,
-`practitioner` and `opinion` sources C or D.
+`practitioner`, `opinion` and `doctrine` sources C or D. `doctrine` marks a written
+method decision of the maintainers, used only where no outside evidence can exist (for
+example how to treat noise in small numbers or where the safety lines are).
+
+| Prefix | Topic | Prefix | Topic |
+| --- | --- | --- | --- |
+| AIS | ai-search-and-geo | LOC | local-and-international |
+| ARC | internal-linking-and-architecture | MEA | measurement-and-experiments |
+| BOT | bottleneck-and-foundations | OPP | opportunity-sizing |
+| CAN | cannibalization | POL | update-policy |
+| CON | content-quality | PRF | technical-performance |
+| IDX | indexing-and-crawling | SDE | structured-data-and-entities |
+| INT | search-intent-and-keyword-strategy | SPM | spam-and-risk |
+| LNK | links-and-authority | TTL | titles-and-snippets |
+| UPD | algorithm-updates-log | | |
 
 ## Gaps and contradictions
 

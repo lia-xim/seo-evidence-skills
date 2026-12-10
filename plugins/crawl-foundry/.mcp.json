@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crawl_foundry": {
+      "type": "http",
+      "url": "https://app.crawlfoundry.com/api/mcp?workspace=${user_config.workspace}"
+    }
+  }
+}

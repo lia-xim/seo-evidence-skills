@@ -9,19 +9,22 @@ either side of a disputed question.
 - Open an issue first for a new topic or a new skill, so we can agree on the scope.
 - Small fixes (a broken link, a typo, an outdated date) can go straight to a pull
   request.
-- Run `node scripts/validate.mjs` before you push. It needs Node 18 or newer and no
-  install. The same check runs on every pull request.
+- Run `node scripts/build.mjs` and then `node scripts/validate.mjs` before you push.
+  They need Node 18 or newer and no install. The same check runs on every pull request.
 
 ## Rules for knowledge entries
 
-The topic files live in `skills/seo-knowledge/references/`, one Markdown file per
-topic. The file name is the topic name.
+The topic files live in `knowledge/`, one Markdown file per topic. The file name is
+the topic name. `skills/seo-knowledge/references/` is a generated copy: never edit it,
+run `node scripts/build.mjs` instead.
 
 **Header.** `topic`, `title`, `summary` (one line) and `last_reviewed` (`YYYY-MM-DD`)
 between `---` lines.
 
 **Rules.** Every rule is one bullet that states one decision or fact an agent can act
-on, and ends with exactly one tag: `[<tier>; S<n>, ...]`.
+on. It starts with its ID in backticks and ends with exactly one tag with at least one
+source: `` - `CAN-045` <rule> [C; S13, S15] ``. A new rule takes the next free number
+of its topic's prefix (see `knowledge/README.md`). IDs are never reused or renumbered.
 
 - Tier A needs at least one `official` source: Google documentation, the Google
   Search Central blog, a Google Search Liaison statement, Search Console help, or
@@ -53,13 +56,16 @@ only into `spam-and-risk`, as recognition knowledge. Never write instructions fo
 | S31 | practitioner | C | 2026-11-06 | Video or article title (what it supports) | Channel or publisher | [link](https://...) |
 ```
 
-- Kind is `official`, `study`, `practitioner` or `opinion`.
-- Tiers lists the tiers of the rules that cite the source.
+- Kind is `official`, `study`, `practitioner`, `opinion` or `doctrine` (a written
+  method decision of the maintainers in `sources/doctrine/`, at most tier C).
+- Tiers lists the tiers of the rules that cite the source. `build.mjs` fills it in.
 - Date is the publication or last update date, `YYYY-MM-DD` or `YYYY-MM`.
 - For a video, put the timestamp of the cited passage into the URL (`&t=754s`).
 
-**Your own words only.** Write rules in your own words. No transcript passages, no
-quotes longer than a few words, no paywalled text. Keep site-specific findings,
+**Your own words only.** Write rules and source notes in your own words. No transcript
+passages, no quotes of 15 or more words, no paywalled text. Transcripts stay local in
+`sources/transcripts/` (ignored by git), where the validator uses them to check
+timestamps and copied text. Keep site-specific findings,
 anecdotes and essays out: every rule must generalise.
 
 ## Rules for skills
@@ -71,6 +77,10 @@ anecdotes and essays out: every rule must generalise.
   break some hosts.
 - Keep a skill under 500 lines. Point to knowledge topics by name instead of copying
   their rules.
+- Derive task skills from the rules. Every step, threshold and decision names the rule
+  ID it rests on, and the section `## Rules this skill applies` lists every ID the skill
+  applies. A new rule must be added to at least one skill or to
+  `knowledge/reference-only.md` with a reason.
 - Skills stay vendor-neutral. Name the data a step needs (for example "Search Console
   page × query rows"), not a product.
 

@@ -8,9 +8,24 @@
     {
       "name": "seo-evidence-skills",
       "source": "./",
-      "description": "Evidence-graded SEO knowledge base and eleven SEO skills that work with any data source.",
+      "description": "Evidence-graded SEO knowledge base and general SEO task skills derived from its rules. Works with any data source.",
       "category": "marketing",
-      "tags": ["seo", "geo", "search-console"]
+      "tags": [
+        "seo",
+        "geo",
+        "search-console"
+      ]
+    },
+    {
+      "name": "crawl-foundry-seo-agent",
+      "source": "./plugins/crawl-foundry",
+      "description": "Optional: a standing SEO agent (conductor, watcher, maker, reviewer) that applies the general skills with Crawl Foundry data. Needs a Crawl Foundry account and its MCP connector.",
+      "category": "marketing",
+      "tags": [
+        "seo",
+        "agent",
+        "mcp"
+      ]
     }
   ]
 }
