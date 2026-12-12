@@ -4,6 +4,19 @@ All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org/): a new topic or skill raises the minor
 version, a change that breaks a skill's name or file layout raises the major version.
 
+## 2.1.0 – 2026-12-12
+
+- New topic `strategy-by-site-type` (prefix STR, 89 rules, 372 sources): the order of
+  moves for a local service provider, a creative freelancer or portfolio, a SaaS
+  product or online tool and an online shop, each move with effort, time to effect,
+  risk, the data that measures it, the steps only a person can do and the signals
+  after 4 and 12 weeks. Grey tactics and open questions per site type are included.
+- seo-strategy (2.1.0) gains the step "Order the moves by site type" and applies all
+  STR rules. seo-knowledge (2.1.0) lists the new topic.
+- Optional plugin `crawl-foundry-seo-agent` 1.16.0: the conductor scouts the site,
+  assigns a site type and plans its moves, the roles report which playbook they run,
+  and the ground rules, maker, reviewer, setup and watcher are updated.
+
 ## 2.0.0 – 2026-12-11
 
 The repository becomes the single source of the knowledge and the skills.

@@ -1,7 +1,7 @@
 {
   "name": "crawl-foundry-seo-agent",
   "displayName": "Crawl Foundry SEO Agent",
-  "version": "1.13.0",
+  "version": "1.16.0",
   "description": "Runs your SEO as a standing agent on Crawl Foundry: a conductor plans weekly, a watcher checks daily with free reads, a maker carries out one work item per run and a reviewer audits the week. The roles apply the general seo-evidence-skills. Crawl Foundry enforces mode, caps and approvals. Needs a Crawl Foundry account and its MCP connector.",
   "author": {
     "name": "Crawl Foundry",

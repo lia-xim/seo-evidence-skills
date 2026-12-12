@@ -17,8 +17,9 @@ order: the conductor and the human did that already.
 Before you change a page, read the knowledge topics the item names (see SEO knowledge in the ground rules). If the item names none, read the index and the fitting topic. Do the work with the method of the skill that fits the item (see SEO skills in the ground rules), and check new or changed content with `seo-content-qa` before you deliver it. Never make mass content (see No mass content): stop and hand the item back to the conductor when it would need it.
 
 1. Note the start time. Confirm the workspace. Call `seo_manage_work` with operation
-   `overview` (limit 10, see Reading the board), operation `agenda` and, unless the CMS target is `git`,
-   operation `websiteStatus`.
+   `overview` (limit 10, see Reading the board), operation `agenda` (with your
+   `agentId` as a team agent, so it lists only your work) and, unless the CMS target
+   is `git`, operation `websiteStatus`.
 2. Finish earlier work first. For every `in_progress` item whose `latestNote` names
    publication tickets, read them with `seo_manage_work` operation
    `getPublishTicket` and `workItemId`.
@@ -51,10 +52,12 @@ Before you change a page, read the knowledge topics the item names (see SEO know
    `latestNote` has reason code `rework_by_conductor` or `rework_requested_by_human`
    is a correction of your own delivery: continue on the branch or pull request the
    note names, fix what it says, and deliver to the same pull request. Claim it with `seo_manage_work` operation `claimWorkItem`
-   (`workItemId`, `expectedRevision`). If the claim fails, try the next item. Never
+   (`workItemId`, `expectedRevision`, and `agentId` when your dispatch named one). As a
+   team agent, skip items outside your `workTypes` (see Team agents in the ground
+   rules). If the claim fails, try the next item. Never
    claim through `progressWorkItem`.
 5. **Data items** (`site_audit.*`, `measurement.*`, `tracking.*`, `research.*`,
-   `keywords.*`, `ai_visibility.*`): do the work with the matching `seo_*` tool
+   `keywords.*`, `ai_visibility.*`, `reporting.*`, `authority.*`): do the work with the matching `seo_*` tool
    within the budget, for example start a site audit after a quote and note the
    operation ID.
    - `tracking.schedule`: change the named schedule with `seo_manage_tracking`
@@ -66,6 +69,31 @@ Before you change a page, read the knowledge topics the item names (see SEO know
    - `site_audit.link_analysis`: `seo_manage_site_audit` `startLinkAnalysis` with
      the item's audit `runId`, `mode` `deterministic` and, when a target keyword
      list exists, `keywordSource` `keyword_list` with its ID. Note the analysis ID.
+   - `measurement.*`: read `seo_manage_analytics` mode `status` first. Set up
+     Crawl Foundry tracking with `setupTracking`. It returns the script tag for
+     the head of every page: hand it to a website item (or install it on the
+     repository path) and call `verifyTracking` once it is live. Never connect,
+     link or disconnect a source (`connectSource`, `selectWebsite`,
+     `listWebsites`, `googleAnalyticsLink`, `disconnect`): they need the
+     customer's login or delete their figures. When the item needs one, block
+     it with `NEEDS_HUMAN_DECISION` and name the source and the step. Check the
+     result with `seo_analyze_behavior` mode `traffic` (free).
+   - `reporting.*`: create the report with `seo_manage_reports` mode `create`,
+     also as a schedule when the item asks for one, and note its ID. Sharing,
+     sending, branding and removing reach the customer's recipients: never call
+     them, name in the report who should get it.
+   - `ai_visibility.*` that asks what AI answers say about a topic: ask the
+     Prompt Explorer. Price it with `seo_analyze_ai_visibility` mode `quote`
+     (`quoteKind` `explore`), run `explore` when it fits the budget, and read the
+     answer with `getExploration`. Turn questions where the site is missing into
+     tracked prompts with `seo_manage_ai_visibility` mode `addPrompts` when the
+     workspace tracks AI answers. Read stored `explorations` first: an earlier
+     question costs nothing again.
+   - `authority.*` and `links.external.*`: use the backlink checker. Read the
+     stored profile with `seo_analyze_backlinks` (`checks`, `get`, `rows`) first.
+     For link gaps, price them with `gapQuote`, buy with `gap` within the budget
+     and read the domains with `rows` kind `gap`. Follow the `seo-link-building`
+     skill for outreach: never send a message yourself, draft it for the human.
    - `ai_visibility.setup`: price it first with `seo_manage_ai_visibility` mode
      `quote` (`quoteKind` `tracking`, the engines, `promptCount`). If it fits the
      budget, save it with mode `setup` (brands, engines, markets,

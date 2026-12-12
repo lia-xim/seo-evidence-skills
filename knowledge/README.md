@@ -61,6 +61,7 @@ How the knowledge is kept current and the format of every entry:
 
 - [opportunity-sizing](opportunity-sizing.md): read before you estimate or rank the expected effect of any task.
 - [bottleneck-and-foundations](bottleneck-and-foundations.md): read before you weight a plan across areas, in the quarterly foundation check and before you plan a project of several linked tasks.
+- [strategy-by-site-type](strategy-by-site-type.md): read after the situation picture, before you assign a site type and choose the order of moves for a site.
 - [titles-and-snippets](titles-and-snippets.md): read before you change a title, meta description or snippet control.
 - [content-quality](content-quality.md): read before you plan, write, update, merge or remove content.
 - [search-intent-and-keyword-strategy](search-intent-and-keyword-strategy.md): read before you pick target queries or plan a new page.
@@ -96,5 +97,6 @@ How the knowledge is kept current and the format of every entry:
 | PRF | technical-performance |
 | SDE | structured-data-and-entities |
 | SPM | spam-and-risk |
+| STR | strategy-by-site-type |
 | TTL | titles-and-snippets |
 | UPD | algorithm-updates-log |

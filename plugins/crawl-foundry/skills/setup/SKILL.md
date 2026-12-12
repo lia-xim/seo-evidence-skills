@@ -153,3 +153,14 @@ Its run report has the summary "Connection test received."
 
 Offer to run the watcher once now. It uses free reads only and shows whether
 everything is connected.
+
+## 9. Updates
+
+Crawl Foundry improves the playbook over time. Routines that read it with
+`getPlaybook` always get the current one. Agents that run from this plugin's files
+compare their version with Crawl Foundry's at the start of every run and read the
+current playbook when theirs is older, so no run works from stale rules. To keep
+the local files current as well, tell the user to turn on auto-update for the
+`crawl-foundry` marketplace under `/plugin`, Marketplaces, or to update by hand with
+`claude plugin marketplace update crawl-foundry` and
+`claude plugin update crawl-foundry-seo-agent@crawl-foundry`.

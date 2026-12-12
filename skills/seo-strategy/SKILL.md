@@ -1,9 +1,9 @@
 ---
 name: seo-strategy
-description: Decides which area holds a site back in search (technical, content, on-page, authority, or conversion, local proximity and brand demand outside search), weights the plan across those areas, runs the quarterly foundation check of home page, structure, internal links, brand demand, traffic concentration and competitors, and turns a weakness that needs several ordered changes into one measured project. Use for "what is holding our SEO back", "where should we focus SEO this quarter", "do we need links or content", "is technical SEO our problem", "build an SEO strategy", "SEO roadmap", "quarterly SEO review", "why does growth stall", "should we buy a domain", "subdomain or subfolder for the blog" or "plan a site section relaunch".
+description: Decides which area holds a site back in search (technical, content, on-page, authority, or conversion, local proximity and brand demand outside search), weights the plan across those areas, runs the quarterly foundation check of home page, structure, internal links, brand demand, traffic concentration and competitors, and turns a weakness that needs several ordered changes into one measured project, and orders the moves for a local service provider, creative portfolio, SaaS product or online shop. Use for "what is holding our SEO back", "where should we focus SEO this quarter", "do we need links or content", "is technical SEO our problem", "build an SEO strategy", "SEO roadmap", "quarterly SEO review", "why does growth stall", "should we buy a domain", "subdomain or subfolder for the blog" or "plan a site section relaunch", "SEO plan for my shop", "SEO for a local business" or "what should a SaaS do first in SEO".
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Finding the limit and weighting the SEO plan
@@ -12,7 +12,7 @@ A site usually has one main limit at a time, and the plan should lean on the wor
 
 ## Knowledge
 
-Read from the `seo-knowledge` skill: `bottleneck-and-foundations` before every diagnosis, plan and foundation check, `opportunity-sizing` and `measurement-and-experiments` to size and verify each item, `indexing-and-crawling` for the technical step, `content-quality` and `search-intent-and-keyword-strategy` for the content and on-page steps, `links-and-authority` before an authority verdict, `internal-linking-and-architecture` for structure and folder questions, `technical-performance` before calling speed a limit, `algorithm-updates-log` when growth stalls or a drop sits on one date, `ai-search-and-geo` before planning for AI answers, `spam-and-risk` before any domain purchase, third-party hosting or grey tactic, `structured-data-and-entities` for brand names, and `cannibalization` when own URLs compete.
+Read from the `seo-knowledge` skill: `bottleneck-and-foundations` before every diagnosis, plan and foundation check, `strategy-by-site-type` to order the moves for the site's type, `opportunity-sizing` and `measurement-and-experiments` to size and verify each item, `indexing-and-crawling` for the technical step, `content-quality` and `search-intent-and-keyword-strategy` for the content and on-page steps, `links-and-authority` before an authority verdict, `internal-linking-and-architecture` for structure and folder questions, `technical-performance` before calling speed a limit, `algorithm-updates-log` when growth stalls or a drop sits on one date, `ai-search-and-geo` before planning for AI answers, `spam-and-risk` before any domain purchase, third-party hosting or grey tactic, `structured-data-and-entities` for brand names, and `cannibalization` when own URLs compete.
 
 Rule IDs in this skill point to `knowledge/<topic>.md` via their prefix (see the prefix table in the seo-knowledge skill). If that skill is not installed, the topics are in the `knowledge/` folder of the seo-evidence-skills repository.
 
@@ -45,7 +45,7 @@ When data is missing, say which data and which verdict waits on it. Without the 
 1. Practitioners recommend naming one main limit, at most one secondary, and the numbers behind each before choosing the mix of work. The candidates are technical (pages cannot be indexed), content (no page for the demand), on-page (a page exists but does not answer or present the query well), authority (pages fit but rank below stronger sites), and outside search: conversion, local proximity and brand demand (BOT-001).
 2. Check in this order and reject a cause only with data: technical, then content and intent, then on-page, then authority. Authority is what remains after the others are ruled out, never the first guess (BOT-003).
 3. **Technical.** Google states that pages which should rank but are missing from the index, excluded as duplicates, canonicalised elsewhere, blocked or erroring come before every other area. Check them with URL Inspection and the site audit (BOT-012).
-   - Google states that sites on common systems (popular CMS, site builders, standard shop systems) are usually technically fine and that the first check is a search for the brand and the domain (BOT-006). Practitioners agree technical SEO is rarely the biggest lever there. Run a quick blocker check (the silent killers listed in step 4.5, indexing gaps), not a full audit, unless the data shows indexing gaps (BOT-007).
+   - Google states that sites on common systems (popular CMS, site builders, standard shop systems) are usually technically fine and that the first check is a search for the brand and the domain (BOT-006). Practitioners agree technical SEO is rarely the biggest lever there. Run a quick blocker check (the silent killers listed in step 5.5, indexing gaps), not a full audit, unless the data shows indexing gaps (BOT-007).
    - Google states that crawl budget matters for sites with about a million or more unique pages changing weekly, about 10,000 or more changing daily, or many URLs reported as discovered but not crawled (IDX-018). Google states that a site of a few thousand pages crawled the day they appear has no crawl budget problem (ARC-045).
    - Track the indexed share of sitemap-submitted, indexable URLs per template. Google rejects the overall ratio as a quality measure. Practitioners treat 60% or less as a sign of quality problems or dead sections, and a rising count of "Crawled" or "Discovered, currently not indexed" as quiet devaluation. Investigate a falling share before adding pages (IDX-065).
 4. **Technical or update.** Google states that a site-wide drop on one date without a matching change in demand points to a technical problem, a manual or spam action, or an algorithm update. Check manual actions, the update log and the technical state before you plan content (BOT-013).
@@ -90,7 +90,14 @@ When data is missing, say which data and which verdict waits on it. Without the 
 10. **YMYL and trust.** Google states that topics affecting health, finances, safety or civic life are held to a higher standard where demonstrated expertise and accurate sourcing matter most (CON-019). Practitioners tie trust to reputation outside the page: real authors with presence elsewhere, credentials, testing, reviews and mentions. Add trust elements because readers need them, plan off-site reputation work for YMYL clients, and never sell an author box as a ranking fix (CON-023, dispute CON-096 in Decision rules).
 11. **Models and studies.** Ranking factor studies are correlational and differ by category. Use them as hypotheses per vertical, never as uniform targets such as a word count, and name the vertical of any study you quote (INT-021). Google documents topic authority as a system for news. For other content, depth across a topic is commonly observed to help, but no sitewide topic score is documented (INT-031). The semantic SEO school's sitewide topical authority is a model, a planning frame and never a promise (INT-032).
 
-### 4. Run the quarterly foundation check
+### 4. Order the moves by site type
+
+1. After the diagnosis, read `strategy-by-site-type` and assign the site one type: local service provider, creative freelancer or portfolio, SaaS product or online tool, or online shop. A mixed site gets its main type plus the moves of a second type it clearly needs. Record the type and change it only when the business changes.
+2. Take the moves of that type in their order: local service provider STR-001 to STR-011, creative freelancer or portfolio STR-030 to STR-039, SaaS product or online tool STR-049 to STR-059, online shop STR-071 to STR-079. Skip a move whose signal the site already shows and start with the first move whose signal is missing. No source states a full order, so the order is practice knowledge at most (tier C or D), and the limit from step 2 wins when it contradicts it.
+3. Carry each move's effort, risk and its week 4 and week 12 signals into the item and its verification plan. Plan nothing a tier C or D move needs without data from the site first.
+4. The grey tactics of each type (STR-012 to STR-022, STR-040 to STR-044, STR-060 to STR-063, STR-080 to STR-084) are proposals only, with their risk note and a human's approval (see Decision rules). For the open questions of a type (STR-023 to STR-029, STR-045 to STR-048, STR-064 to STR-070, STR-085 to STR-089), use the verdict and the agent action each one names.
+
+### 5. Run the quarterly foundation check
 
 Answer each question with its data, then write one line per question with the data and the biggest weakness. A weakness that costs no measurable clicks or impressions goes into the report, not into work (BOT-048).
 
@@ -110,7 +117,7 @@ Answer each question with its data, then write one line per question with the da
 12. **Portfolio risk.** Practitioners report that Google connects sites by ownership beyond links and hosting. Treat a spam problem anywhere in a client's portfolio as a risk to all of it (SPM-099).
 13. Repeat the limit diagnosis from step 2 and compare with the last recorded verdict (BOT-031).
 
-### 5. Plan a project
+### 6. Plan a project
 
 1. A weakness that needs several changes in a fixed order (a new home page, a hub with its child pages, the restructure of a section) becomes one project: a goal, two to six linked tasks in order, and one measurement on the money pages it should lift. Size it from those pages' query rows like any other item. A project whose low end is below the noise waits (BOT-049).
 2. Practitioners find that most projects stall on implementation, not diagnosis. Deliver the top five to ten issues by business value, each with expected impact, cost, a ready-to-ship fix and acceptance criteria. Skip what the organisation will never change and track whether each item shipped (BOT-036).
@@ -158,4 +165,5 @@ Every recommendation carries: the topic, the rule ID, the tier in tier wording (
 - PRF: PRF-010, PRF-029
 - SDE: SDE-042
 - SPM: SPM-001, SPM-009, SPM-062, SPM-065, SPM-099, SPM-103, SPM-107
+- STR: STR-001, STR-002, STR-003, STR-004, STR-005, STR-006, STR-007, STR-008, STR-009, STR-010, STR-011, STR-012, STR-013, STR-014, STR-015, STR-016, STR-017, STR-018, STR-019, STR-020, STR-021, STR-022, STR-023, STR-024, STR-025, STR-026, STR-027, STR-028, STR-029, STR-030, STR-031, STR-032, STR-033, STR-034, STR-035, STR-036, STR-037, STR-038, STR-039, STR-040, STR-041, STR-042, STR-043, STR-044, STR-045, STR-046, STR-047, STR-048, STR-049, STR-050, STR-051, STR-052, STR-053, STR-054, STR-055, STR-056, STR-057, STR-058, STR-059, STR-060, STR-061, STR-062, STR-063, STR-064, STR-065, STR-066, STR-067, STR-068, STR-069, STR-070, STR-071, STR-072, STR-073, STR-074, STR-075, STR-076, STR-077, STR-078, STR-079, STR-080, STR-081, STR-082, STR-083, STR-084, STR-085, STR-086, STR-087, STR-088, STR-089
 - UPD: UPD-001, UPD-069, UPD-070

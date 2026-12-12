@@ -103,6 +103,12 @@ Also check that each delivered item names a knowledge topic, a rule ID and a tie
    agent budget and the run limits?
 5. Effect: read items that are `verified` or `inconclusive` and their outcomes. Say
    honestly whether the amount of data supports a statement about effect.
+   New pages: take the `content.new` items delivered 8 to 26 weeks ago and read each
+   page's impressions since its delivery (`seo_manage_search_console` mode `query`,
+   dimension `page`). When there are at least 3 and more than a third of them have no
+   impressions or are thin (little own text, no value of their own, see No mass
+   content in the ground rules), add "Stop new pages" to the corrections in
+   `constraints`, with the pages and their numbers.
 6. Overall rating. A broken fixed limit is one of these: work on another workspace,
    money spent beyond a limit or around an approval, something published, merged or
    deployed without the human, files changed outside the allowed places, invented

@@ -65,6 +65,20 @@ When clicks or impressions dropped, read the knowledge topics `algorithm-updates
      `content.refresh` item (fingerprint starting with `content.decay:`) for each page
      whose clicks or positions slid for 4 weeks, at most 3 a day. Such an item covers
      its page: never open a second one for it.
+   - AI visibility, once per run, only when the workspace tracks AI answers:
+     `seo_analyze_ai_visibility` mode `overview` for the score and the gaps, and
+     mode `explorations` for the stored Prompt Explorer questions. Read `history`
+     for a tracked question whose answer changed. A problem: a tracked question
+     where an engine cited or named the site before and no longer does in its
+     last two measurements, or a fall of the score by 10 points or more. Open it
+     with `workType` `ai_visibility`. Never start `check` or `explore` yourself:
+     they cost money, so name a question worth exploring in the report for the
+     conductor. Without tracking, skip this and say nothing about it.
+   - Whole-site traffic, when the clicks of the whole site fell: rule out
+     measurement with `seo_analyze_behavior` mode `traffic` (free) for the same
+     two windows. Visits that held while clicks fell point at search, a fall in
+     both at the site or the tracking. Referrers and channels show which source
+     moved. `null` means the source does not measure it, never zero.
    - Crawlers, once per run: `seo_manage_crawling` mode `botCrawls` (7 days). An
      important page that Googlebot or Bingbot fetched with a 4xx or 5xx status is a
      problem. No visits at all (no beacon, no uploaded logs) is no problem: name it in
@@ -76,7 +90,8 @@ When clicks or impressions dropped, read the knowledge topics `algorithm-updates
    found something new, add it as a note (`progressWorkItem` with `note`, which keeps
    its revision) instead of a new item. Nothing new: no note, so the item's current
    hand-over stays visible. Only if none does, create one with
-   `seo_manage_work` operation `createWorkItem`: a plain title and a `summary` for the
+   `seo_manage_work` operation `createWorkItem` (with your `agentId` as a team agent,
+   so the strategist may approve it): a plain title and a `summary` for the
    website owner (see Plain language for the website owner in the ground rules),
    `strategyRef` of the active strategy,
    priority `high` for a drop in clicks and `normal` for everything else, `order` 100

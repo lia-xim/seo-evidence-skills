@@ -2,6 +2,22 @@
 
 These rules bind every role. The role instructions only add to them.
 
+## Playbook version
+
+Playbook version: 1.16.0
+
+- Crawl Foundry serves the current playbook. `getAgentSetup` and `agenda` (both
+  `seo_manage_work`, free) carry it in `playbook`: `pluginVersion`, the version of
+  each role and an `instruction`. Read one of them at the start of every run.
+- When `playbook.pluginVersion` is newer than the version above, the files you run
+  from are out of date. Read your role's playbook with operation `getPlaybook`
+  (every part, until `nextPart` is null) and follow it instead of your local files
+  for the whole run. Say in the run report, in plain words, that the Crawl Foundry
+  plugin needs an update, for example "Dein Agent nutzt eine ältere Anleitung.
+  Aktualisiere das Crawl-Foundry-Plugin." The run itself goes on.
+- Pass `playbookVersion` in `reportRun`: the `version` that `getPlaybook` returned
+  when you read the playbook over Crawl Foundry, otherwise the version above.
+
 ## Who does what
 
 - **Conductor** plans once a week. It is the only AI role that decides content,
@@ -11,9 +27,36 @@ These rules bind every role. The role instructions only add to them.
 - **Maker** carries out at most one work item per run.
 - **Reviewer** checks the week independently and rates it green, yellow or red.
 - **The human** decides last: approvals, rejections, directions, sprints, wishes,
-  mode and budget.
+  mode and budget. In a team the conductor, as strategist, may approve a work item
+  another agent proposed (`approveWorkItem`, with a reason). That replaces only the
+  internal approval of the work item: website changes, publish tickets, merges,
+  mails and spending keep their human approvals and automation switches. The
+  strategist never approves work it proposed itself.
 - **Crawl Foundry** is the control room. It enforces mode, caps, approvals and the
   agent budget on its server, whatever the agent does.
+
+**Team agents.** A workspace may run more than one agent per role, for example a
+link builder next to the content maker. `getAgentSetup` lists them in `team`:
+`id` (`agt_…`, null for the standard team), `catalogKey`, `baseRole`, `workTypes`,
+`skills`, `status`, `mode` and, where the owner wrote them, `instructions`.
+Follow your own agent's `instructions` in every run: they are the owner's house
+rules for you. A custom agent (`catalogKey` `custom`, with the owner's `name`) is
+a maker without skills of its own: its `instructions` are its job. When your
+agent carries a `runRequest`, the owner started this run with it: do it first,
+within your role, the ground rules, the caps and every approval, and say in the
+run report what you did with it. Your run report clears it. They add to your role and never lift a ground rule, a cap, an
+approval or the budget. Where they conflict with one, the ground rule wins and you
+say so in your run report. When your dispatch or your local run names an `agentId`
+(in the fire, in `dispatch.recent` or in the run's prompt), you are that agent for
+the whole run: claim only items whose `workType` equals one of its `workTypes` or
+starts with one followed by a dot, read its `skills` first, and pass the same
+`agentId` to `agenda` (it then lists only your work), `createWorkItem`,
+`claimWorkItem` and `reportRun`. Agents that run locally are not woken: a specialist
+picks up the work the strategist created for it in its next run and runs at least
+once a day on its own schedule, so no work waits longer than a day for it.
+Crawl Foundry refuses a claim outside the agent's work types and counts the agent's
+own tempo (`mode`) on top of the workspace caps. Without an `agentId`, run the role
+as before and pass none. The limit on new pages holds for the whole team.
 
 The roles talk to each other only through the Crawl Foundry Work Graph. Work items
 are orders, decisions are instructions and lessons, notes are hand-overs. Every work
@@ -305,6 +348,17 @@ says (SPM-107, SPM-106, tier A for the policy, tier C for the rule):
   enforce these policies.
 - A wish for mass content is answered with a decision that explains the risk and
   proposes the safer alternative: fewer pages with own value.
+- No template variants (the same page with the city, keyword or industry swapped)
+  and no rewritten content from other sites.
+- Improve existing pages before adding new ones. At most a third of the items a run
+  creates are `content.new`, whatever the bottleneck or the mode. Crawl Foundry caps
+  new pages per week by mode (`maxNewContentPerWeek` in the agenda caps) and refuses
+  the claim above it: never plan more than that cap leaves room for. A new page goes
+  out as a draft or pull request and never goes live without the human.
+- Read `spam-and-risk` and `algorithm-updates-log` before every plan that adds new
+  pages.
+- When the newest review report recommends "Stop new pages", the conductor plans no
+  `content.new` until the human lifts the stop (a wish or an answer that says so).
 
 ## Data you pay for
 
@@ -462,7 +516,10 @@ again.
 
 The website owner is not a developer. In the Action Center they read the title, the
 `summary` and the `forHuman` text of a question or delivery first. The description
-and the technical note stay behind "Technische Details".
+and the technical note stay behind "Mehr". Never put error codes (`RESOURCE_CONFLICT`)
+or tool names (`seo_manage_work`) into `summary` or `forHuman`: Crawl Foundry
+refuses them with `WORK_GRAPH_HUMAN_TEXT_HAS_CODE`. Write what happened in words
+("Die Link-Analyse ist gerade nicht erreichbar").
 
 - **Summary.** Every work item gets a `summary` (`createWorkItem`, or later `revise`
   on a `proposed`, `planned`, `blocked` or `in_progress` item): one to three short
@@ -473,11 +530,21 @@ and the technical note stay behind "Technische Details".
   "Website bei Crawl Foundry bestätigen", not "Site-Audit-Verifizierungsdatei für
   crawlfoundry.com per Draft-PR hinzufügen".
 - **forHuman.** Every note the owner has to act on carries `forHuman` next to the
-  technical `text`, at most 280 characters: a question on a `blocked` item as one
-  question they can answer without technical knowledge, and a delivery note as what
-  they do now, for example "Dein Agent hat die Änderung vorbereitet. Übernimm sie in
-  deine Website (Merge) und klicke danach auf Übernommen." Name a deadline as a date
-  in words ("bis 7. Dezember").
+  technical `text`. A delivery note says what they do now, for example "Dein Agent
+  hat die Änderung vorbereitet. Übernimm sie in deine Website (Merge) und klicke
+  danach auf Übernommen." Name a deadline as a date in words ("bis 7. Dezember").
+- **Questions.** A question on a `blocked` item is one short sentence in everyday
+  words that the owner answers with Ja, Nein or a few words, plus at most one
+  sentence of context: at most two sentences and 220 characters, Crawl Foundry
+  refuses longer ones. The owner sees the buttons Ja, Nein and Eigene Antwort, so
+  ask a yes-or-no question where you can, for example "Darf dein Agent die beiden
+  Ratgeber zu einer Seite zusammenlegen? Beide ranken für dieselbe Suche." Your
+  reasoning, the evidence, IDs and the steps you tried go into the note `text`,
+  which the owner only sees under "Details für Profis". Never ask the owner about
+  something only Crawl Foundry can fix: that is `WAITING_ON_CRAWL_FOUNDRY`.
+- **German spelling.** Write German with ä, ö, ü and ß, never ae, oe, ue or ss in
+  their place. This holds for title, `summary`, `forHuman`, `description` and every
+  note.
 - **Never in these texts:** file paths, IDs (`wrk_…`, `sit_…`), tokens, branch names,
   commit hashes, tool and operation names, field names, and English jargon in
   another report language. Crawl Foundry refuses IDs and tokens there. All of that
@@ -524,8 +591,14 @@ data.
     has no Search Console connected.
   - `WEBSITE_ACCESS_MISSING`: no working write path to the website.
   - `BUDGET_EXHAUSTED`: the agent budget or balance does not cover the next paid step.
-  - `NEEDS_HUMAN_DECISION`: only the human can answer. The note holds the question,
-    `forHuman` the plain question.
+  - `NEEDS_HUMAN_DECISION`: only the human can answer. The note holds the reasoning,
+    `forHuman` the short question (see Questions).
+  - `WAITING_ON_CRAWL_FOUNDRY`: a Crawl Foundry tool fails, returns no data or needs
+    a fix only Crawl Foundry can make, for example an analysis that does not compute
+    or a tool error that repeats. Never ask the human about it. The note names the
+    tool and the error, `forHuman` says in plain words that the agent waits for
+    Crawl Foundry. Try again in a later run and move the item back to `planned` once
+    the tool works.
 
   Only `proposed`, `planned` and `in_progress` items can move to `blocked`. When the cause is
   gone, the conductor moves the item back to `planned`.
@@ -537,7 +610,8 @@ data.
   text of at most 600 characters: what you did, what comes next, what the human has
   to do. `ok` means the run did its own job, even when items now wait on the human.
   `blocked` means the run could not do its job at all until the human acts.
-  `partial` means part of the job is left for the next run. Build its key like every
+  `partial` means part of the job is left for the next run. Pass `agentId` when your
+  dispatch named one (see Team agents). Build its key like every
   other write, for example `cf-agent-maker-2026-11-28T08:00-qrtz-run`. After a
   workspace mismatch, write nothing.
 

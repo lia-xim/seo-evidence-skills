@@ -1,10 +1,10 @@
 ---
 name: seo-knowledge
-description: Evidence-graded SEO knowledge base with 16 topics, about 1,240 rules with stable IDs, about 1,300 dated sources and a tier from A (Google states it) to D (one person's opinion) on every rule. Use before any SEO decision, recommendation or audit, to look up what Google says, what tests and practitioners show, where the two disagree, and which tactics are grey or black. Other seo-* skills read their topics from here.
+description: Evidence-graded SEO knowledge base with 17 topics, about 1,330 rules with stable IDs, about 1,700 dated sources and a tier from A (Google states it) to D (one person's opinion) on every rule. Use before any SEO decision, recommendation or audit, to look up what Google says, what tests and practitioners show, where the two disagree, and which tactics are grey or black. Other seo-* skills read their topics from here.
 license: CC-BY-4.0
 metadata:
   last_reviewed: "2026-12-09"
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # SEO knowledge
@@ -73,6 +73,7 @@ How to weigh them:
 | --- | --- |
 | [opportunity-sizing](references/opportunity-sizing.md) | you estimate or rank the expected effect of any task |
 | [bottleneck-and-foundations](references/bottleneck-and-foundations.md) | you decide which area holds a site back, run a quarterly foundation check, or plan a project of several linked tasks |
+| [strategy-by-site-type](references/strategy-by-site-type.md) | you assign a site type (local service provider, creative freelancer or portfolio, SaaS product or online tool, online shop) and choose the order of moves for it |
 | [titles-and-snippets](references/titles-and-snippets.md) | you change a title, meta description or snippet control |
 | [content-quality](references/content-quality.md) | you plan, write, update, merge or remove content |
 | [search-intent-and-keyword-strategy](references/search-intent-and-keyword-strategy.md) | you pick target queries or plan a new page |
@@ -105,15 +106,15 @@ example how to treat noise in small numbers or where the safety lines are).
 
 | Prefix | Topic | Prefix | Topic |
 | --- | --- | --- | --- |
-| AIS | ai-search-and-geo | LOC | local-and-international |
-| ARC | internal-linking-and-architecture | MEA | measurement-and-experiments |
-| BOT | bottleneck-and-foundations | OPP | opportunity-sizing |
-| CAN | cannibalization | POL | update-policy |
-| CON | content-quality | PRF | technical-performance |
-| IDX | indexing-and-crawling | SDE | structured-data-and-entities |
-| INT | search-intent-and-keyword-strategy | SPM | spam-and-risk |
+| AIS | ai-search-and-geo | MEA | measurement-and-experiments |
+| ARC | internal-linking-and-architecture | OPP | opportunity-sizing |
+| BOT | bottleneck-and-foundations | POL | update-policy |
+| CAN | cannibalization | PRF | technical-performance |
+| CON | content-quality | SDE | structured-data-and-entities |
+| IDX | indexing-and-crawling | SPM | spam-and-risk |
+| INT | search-intent-and-keyword-strategy | STR | strategy-by-site-type |
 | LNK | links-and-authority | TTL | titles-and-snippets |
-| UPD | algorithm-updates-log | | |
+| LOC | local-and-international | UPD | algorithm-updates-log |
 
 ## Gaps and contradictions
 
