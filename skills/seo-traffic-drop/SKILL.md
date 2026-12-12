@@ -3,7 +3,7 @@ name: seo-traffic-drop
 description: Diagnoses a drop in organic clicks, impressions or rankings. Dates and shapes the drop, rules out Search Console and rank tracker artefacts, demand, seasonality and SERP or AI Overview changes, segments by folder, query and device, then matches what is left to technical faults, the site's own changes and Google core, spam or site reputation updates before any fix. Use when someone says "our traffic dropped", "we lost rankings", "were we hit by the core update", "recover from the spam update", "impressions fell but clicks held", "CTR fell at the same position", "the rank tracker shows a crash", "the brand no longer ranks", or after a release, migration or local ranking shift.
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # Diagnose an organic traffic drop
@@ -20,6 +20,7 @@ Read these topics of the `seo-knowledge` skill:
 - `spam-and-risk` and `links-and-authority`: when the drop sits in a spam update window, the site published at scale or bought links.
 - `content-quality`, `search-intent-and-keyword-strategy`, `internal-linking-and-architecture` and `cannibalization`: when the loss sits in folders or query groups after a core update.
 - `ai-search-and-geo`: when clicks or CTR fell at stable positions.
+- `image-and-video-search`: when the loss sits in Discover, image or video search, or in YouTube referrals.
 - `local-and-international`: for local businesses and sites in several languages.
 - `bottleneck-and-foundations`: for the order of checks and the repeat diagnosis.
 
@@ -211,6 +212,7 @@ Check the dashboard for current dates before you use any window (UPD-007, UPD-08
 - LNK: LNK-041, LNK-087, LNK-090
 - LOC: LOC-024, LOC-028, LOC-029, LOC-036, LOC-049, LOC-050, LOC-051, LOC-061
 - MEA: MEA-002, MEA-003, MEA-004, MEA-005, MEA-013, MEA-014, MEA-015, MEA-016, MEA-017, MEA-018, MEA-019, MEA-030, MEA-031, MEA-032, MEA-033, MEA-034, MEA-035, MEA-036, MEA-037, MEA-038, MEA-039, MEA-048, MEA-049, MEA-050, MEA-051, MEA-052, MEA-053, MEA-057, MEA-058, MEA-065, MEA-083, MEA-084
+- MED: MED-076, MED-083, MED-084
 - OPP: OPP-008, OPP-010, OPP-011, OPP-018, OPP-029, OPP-030, OPP-031, OPP-033, OPP-037, OPP-057
 - PRF: PRF-030, PRF-032, PRF-036, PRF-038
 - SPM: SPM-017, SPM-034, SPM-041, SPM-048, SPM-056, SPM-057, SPM-058, SPM-073, SPM-100, SPM-101, SPM-102, SPM-106

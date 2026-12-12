@@ -70,6 +70,7 @@ How the knowledge is kept current and the format of every entry:
 - [indexing-and-crawling](indexing-and-crawling.md): read before you act on a Page indexing status, robots rule, canonical, sitemap, redirect or migration.
 - [structured-data-and-entities](structured-data-and-entities.md): read before you add or change structured data or work on brand entity signals.
 - [technical-performance](technical-performance.md): read before you prioritise Core Web Vitals, rendering or speed work.
+- [image-and-video-search](image-and-video-search.md): read before you work on images, videos, YouTube or Discover, and for photographers, shops, media sites and video sites.
 - [links-and-authority](links-and-authority.md): read before you plan link building, digital PR or a disavow.
 - [spam-and-risk](spam-and-risk.md): read before you vet a link seller, vendor or domain, judge a competitor's sudden gains, audit a site's spam history or before you propose any grey tactic.
 - [ai-search-and-geo](ai-search-and-geo.md): read before you plan for AI Overviews, AI Mode or citations in ChatGPT, Perplexity, Claude, Gemini or Copilot.
@@ -92,6 +93,7 @@ How the knowledge is kept current and the format of every entry:
 | LNK | links-and-authority |
 | LOC | local-and-international |
 | MEA | measurement-and-experiments |
+| MED | image-and-video-search |
 | OPP | opportunity-sizing |
 | POL | update-policy |
 | PRF | technical-performance |

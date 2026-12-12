@@ -3,7 +3,7 @@ name: seo-structured-data
 description: Plans, audits and checks structured data with evidence-graded rules. Covers which schema types still earn rich results, retired features such as FAQ and HowTo, truth and visibility of marked-up facts, Product, ProductGroup, merchant and return policy markup kept in line with the Merchant Center feed, review stars and their rules, breadcrumbs, LocalBusiness, Organization, WebSite and sameAs, and brand entity work for knowledge panels and AI answers. Use for "add schema", "structured data audit", "why did our rich results disappear", "Rich Results Test errors", "FAQ schema", "product markup", "review stars", "Organization schema", "sameAs", "knowledge panel", "entity SEO", "does schema help AI Overviews or ChatGPT" or "does schema help rankings".
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # Structured data and entity signals
@@ -20,7 +20,8 @@ entity work, `algorithm-updates-log` before you plan a type (features get retire
 `spam-and-risk` before you touch review markup or judge a competitor's markup,
 `ai-search-and-geo` when the question is AI answers or FAQ content,
 `local-and-international` for LocalBusiness, `titles-and-snippets` for the site name and
-the result image, `search-intent-and-keyword-strategy` for Merchant Center data, and
+the result image, `image-and-video-search` for ImageObject, VideoObject, Clip and product
+images, `search-intent-and-keyword-strategy` for Merchant Center data, and
 `measurement-and-experiments` before you judge a result.
 
 Rule IDs in this skill point to `knowledge/<topic>.md` via their prefix (see the prefix
@@ -419,6 +420,7 @@ Hand back:
 - INT: INT-062, INT-064
 - LNK: LNK-065
 - LOC: LOC-012, LOC-031, LOC-047
+- MED: MED-026, MED-029, MED-030, MED-031, MED-036, MED-037, MED-047, MED-048, MED-052, MED-053, MED-054, MED-057, MED-095
 - SDE: SDE-001, SDE-002, SDE-003, SDE-004, SDE-005, SDE-006, SDE-007, SDE-008, SDE-009, SDE-010, SDE-011, SDE-012, SDE-013, SDE-014, SDE-015, SDE-016, SDE-017, SDE-018, SDE-019, SDE-020, SDE-021, SDE-022, SDE-023, SDE-024, SDE-025, SDE-026, SDE-027, SDE-028, SDE-029, SDE-030, SDE-031, SDE-032, SDE-033, SDE-034, SDE-035, SDE-036, SDE-037, SDE-038, SDE-039, SDE-040, SDE-041, SDE-042, SDE-043, SDE-044, SDE-045, SDE-046, SDE-047, SDE-048, SDE-049, SDE-050, SDE-051, SDE-052, SDE-053
 - SPM: SPM-018, SPM-023, SPM-029, SPM-030, SPM-061
 - TTL: TTL-005, TTL-040, TTL-041, TTL-042, TTL-043, TTL-044, TTL-057, TTL-058

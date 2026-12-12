@@ -1,7 +1,7 @@
 {
   "name": "seo-evidence-skills",
   "displayName": "SEO Evidence Skills",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Evidence-graded SEO knowledge and skills for AI agents: 16 topics with stable rule IDs, dated sources and an evidence tier on every rule, plus task skills derived from those rules for strategy, sizing, traffic drops, audits, migrations, keywords, content, links, risk, AI search, local and international SEO, measurement, experiments, reporting and reviews.",
   "author": {
     "name": "Crawl Foundry"

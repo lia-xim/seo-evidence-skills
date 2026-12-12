@@ -4,7 +4,7 @@ These rules bind every role. The role instructions only add to them.
 
 ## Playbook version
 
-Playbook version: 1.16.0
+Playbook version: 1.17.0
 
 - Crawl Foundry serves the current playbook. `getAgentSetup` and `agenda` (both
   `seo_manage_work`, free) carry it in `playbook`: `pluginVersion`, the version of

@@ -3,7 +3,7 @@ name: seo-content-refresh
 description: Decides page by page whether existing content should be refreshed, merged, noindexed, removed or left alone, then carries out the change without losing links, long-tail queries or trust. Covers content decay, refresh triggers, gap analysis against the current results, honest update dates and year stamps, seasonal and event pages, merges and redirects, 404 and 410 removals, pruning after a sitewide drop and cleanup of scaled or AI-written sections. Use for a content audit, a refresh plan, "which old posts should we update", "should we merge these two articles", "can we delete these pages", "our blog traffic is decaying", "prune thin content", "update the year in our best-of list", seasonal sale pages, or removed products and posts.
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # Refresh, merge, prune or remove existing content
@@ -11,6 +11,8 @@ metadata:
 This job decides what happens to pages that already exist: a real update, a merge into a stronger page, noindex, removal, or nothing. The common mistake is to act on age or traffic alone. Teams bump dates on unchanged pages, delete low-traffic pages that still hold links or customers, merge pages that each own a long tail, and redirect everything dead to the home page.
 
 ## Knowledge
+
+Read `image-and-video-search` before you add or change images or videos on a page, or plan a YouTube version of it.
 
 Read from the `seo-knowledge` skill. Rule IDs in this skill point to `knowledge/<topic>.md` through their prefix (see the prefix table in the seo-knowledge skill). If that skill is not installed, the topics are in the `knowledge/` folder of the seo-evidence-skills repository.
 
@@ -194,6 +196,7 @@ Every recommendation carries: the topic, the rule ID, the tier in tier wording (
 - LNK: LNK-019, LNK-050
 - LOC: LOC-043
 - MEA: MEA-008, MEA-075, MEA-076
+- MED: MED-005, MED-016, MED-017, MED-019, MED-020, MED-022, MED-023, MED-025, MED-033, MED-038, MED-059, MED-067, MED-079
 - OPP: OPP-007, OPP-045, OPP-047
 - SPM: SPM-016, SPM-054, SPM-055, SPM-056, SPM-057, SPM-058
 - TTL: TTL-013, TTL-014, TTL-037, TTL-038, TTL-039, TTL-052, TTL-053, TTL-054, TTL-065, TTL-069

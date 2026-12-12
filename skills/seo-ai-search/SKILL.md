@@ -3,7 +3,7 @@ name: seo-ai-search
 description: Plans and measures a site's visibility in Google AI Overviews and AI Mode and its citations in ChatGPT, Perplexity, Claude, Gemini and Copilot, from evidence-graded rules. Audits AI crawler access and the Search generative AI controls, sizes AI traffic from the site's own data, builds and samples a prompt set, maps fan-out queries, diagnoses each missing citation as a rank gap or a corroboration gap, plans owned-page and third-party work, and reports presence per engine with ranges. Use for GEO, AEO, LLM SEO, AI Overview optimisation, "why does ChatGPT not mention us", AI citations, brand answers in assistants, llms.txt, FAQ or schema-for-AI questions, Google-Extended, GPTBot or OAI-SearchBot decisions, AI visibility tracking, AI referral reporting and click loss from AI Overviews.
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # AI search visibility and citations
@@ -11,6 +11,8 @@ metadata:
 This job decides where a brand should appear in AI answers, what work gets it there and how to tell whether anything changed. The common mistake is to treat AI search as a separate discipline with its own files, markup and page versions, and then to read one prompt run as a result. Google states its AI features are still SEO (AIS-002), and practitioners observe that LLM answers vary so much between runs that a single result proves nothing (AIS-035).
 
 ## Knowledge
+
+Read `image-and-video-search` before you plan YouTube or video work for AI answers.
 
 Rule IDs in this skill point to `knowledge/<topic>.md` via their prefix (see the prefix table in the `seo-knowledge` skill). If that skill is not installed, the topics are in the `knowledge/` folder of the seo-evidence-skills repository.
 
@@ -245,6 +247,7 @@ Hand back, in this order:
 - LNK: LNK-018, LNK-037, LNK-063, LNK-081
 - LOC: LOC-027, LOC-032, LOC-038, LOC-052, LOC-053, LOC-054, LOC-055, LOC-072
 - MEA: MEA-021, MEA-027, MEA-036, MEA-061, MEA-062, MEA-063, MEA-064, MEA-065, MEA-066, MEA-067, MEA-068, MEA-074, MEA-078, MEA-079, MEA-086, MEA-087
+- MED: MED-059, MED-067, MED-068, MED-069, MED-070, MED-071, MED-072, MED-073, MED-074
 - OPP: OPP-015, OPP-018, OPP-021, OPP-027, OPP-029, OPP-034, OPP-049, OPP-050, OPP-053, OPP-057, OPP-058, OPP-059
 - PRF: PRF-031
 - SDE: SDE-003, SDE-009, SDE-010, SDE-018, SDE-033, SDE-034, SDE-036, SDE-037, SDE-051, SDE-053

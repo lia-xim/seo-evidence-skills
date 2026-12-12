@@ -3,7 +3,7 @@ name: seo-internal-linking
 description: Plans and audits internal links, hubs, navigation, breadcrumbs, pagination, anchors and site architecture with evidence-graded rules. Finds orphan and deep pages, links search engines cannot follow, authority stuck on the home page, money pages without contextual links, template link bloat and links to redirects or non-canonical URLs, then picks link sources and anchors and sets a measurement plan. Use for "internal linking audit", "which pages should link to this page", "build a topic hub", "orphan pages", "click depth", "fix our navigation", "anchor text for internal links", "subdomain or subfolder for the blog", "our new pages are not getting indexed" or "push this page with internal links".
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # Plan internal links and site architecture
@@ -20,6 +20,7 @@ Read from the `seo-knowledge` skill: `internal-linking-and-architecture` before 
 hub or navigation change, `bottleneck-and-foundations` to decide how much of a plan goes
 to links and where authority sits, `indexing-and-crawling` when pages are not crawled or
 indexed, `cannibalization` when two of the site's URLs compete for one query,
+`image-and-video-search` when new articles need early Discover engagement,
 `links-and-authority` to see where external links land, `content-quality` before you
 remove, merge or move a page, `search-intent-and-keyword-strategy` before you plan a hub,
 and `measurement-and-experiments` before you set the verification window.
@@ -309,3 +310,4 @@ orphans or click depth. Without backlink data you cannot tell where authority la
 - INT: INT-030
 - LNK: LNK-064
 - MEA: MEA-001, MEA-010
+- MED: MED-081

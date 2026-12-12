@@ -93,6 +93,10 @@ Then decide the site type and the moves:
   its main type and the moves of the second type it clearly needs. Record it once
   with `recordDecision`, choice "Site type: <type>", and again only when the business
   changes.
+- Read `image-and-video-search` as well when the site is a photographer or portfolio,
+  an online shop, a media or news site or a video site, or when images, videos, YouTube
+  or Discover show up in the situation picture. Its moves by site type add to the moves
+  of the type.
 - Take the moves of that type in their order. Skip a move the situation picture shows
   as done, and start with the first move whose signal is missing. The bottleneck of
   step 6 decides when it contradicts the order. Use the tier and the risk of each

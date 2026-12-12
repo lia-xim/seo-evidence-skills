@@ -3,7 +3,7 @@ name: seo-strategy
 description: Decides which area holds a site back in search (technical, content, on-page, authority, or conversion, local proximity and brand demand outside search), weights the plan across those areas, runs the quarterly foundation check of home page, structure, internal links, brand demand, traffic concentration and competitors, and turns a weakness that needs several ordered changes into one measured project, and orders the moves for a local service provider, creative portfolio, SaaS product or online shop. Use for "what is holding our SEO back", "where should we focus SEO this quarter", "do we need links or content", "is technical SEO our problem", "build an SEO strategy", "SEO roadmap", "quarterly SEO review", "why does growth stall", "should we buy a domain", "subdomain or subfolder for the blog" or "plan a site section relaunch", "SEO plan for my shop", "SEO for a local business" or "what should a SaaS do first in SEO".
 license: CC-BY-4.0
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Finding the limit and weighting the SEO plan
@@ -12,7 +12,7 @@ A site usually has one main limit at a time, and the plan should lean on the wor
 
 ## Knowledge
 
-Read from the `seo-knowledge` skill: `bottleneck-and-foundations` before every diagnosis, plan and foundation check, `strategy-by-site-type` to order the moves for the site's type, `opportunity-sizing` and `measurement-and-experiments` to size and verify each item, `indexing-and-crawling` for the technical step, `content-quality` and `search-intent-and-keyword-strategy` for the content and on-page steps, `links-and-authority` before an authority verdict, `internal-linking-and-architecture` for structure and folder questions, `technical-performance` before calling speed a limit, `algorithm-updates-log` when growth stalls or a drop sits on one date, `ai-search-and-geo` before planning for AI answers, `spam-and-risk` before any domain purchase, third-party hosting or grey tactic, `structured-data-and-entities` for brand names, and `cannibalization` when own URLs compete.
+Read from the `seo-knowledge` skill: `bottleneck-and-foundations` before every diagnosis, plan and foundation check, `strategy-by-site-type` to order the moves for the site's type, `opportunity-sizing` and `measurement-and-experiments` to size and verify each item, `indexing-and-crawling` for the technical step, `content-quality` and `search-intent-and-keyword-strategy` for the content and on-page steps, `links-and-authority` before an authority verdict, `internal-linking-and-architecture` for structure and folder questions, `technical-performance` before calling speed a limit, `algorithm-updates-log` when growth stalls or a drop sits on one date, `ai-search-and-geo` before planning for AI answers, `spam-and-risk` before any domain purchase, third-party hosting or grey tactic, `structured-data-and-entities` for brand names, `image-and-video-search` when images, videos, YouTube or Discover matter for the site, and `cannibalization` when own URLs compete.
 
 Rule IDs in this skill point to `knowledge/<topic>.md` via their prefix (see the prefix table in the seo-knowledge skill). If that skill is not installed, the topics are in the `knowledge/` folder of the seo-evidence-skills repository.
 
@@ -161,6 +161,7 @@ Every recommendation carries: the topic, the rule ID, the tier in tier wording (
 - INT: INT-018, INT-021, INT-031, INT-032, INT-037, INT-045, INT-046, INT-048, INT-050, INT-052, INT-061, INT-084
 - LNK: LNK-002, LNK-004, LNK-007, LNK-026, LNK-044, LNK-091
 - MEA: MEA-046, MEA-055, MEA-068, MEA-070, MEA-072, MEA-077
+- MED: MED-001, MED-002, MED-003, MED-004, MED-005, MED-019, MED-034, MED-045, MED-046, MED-057, MED-058, MED-061, MED-062, MED-063, MED-069, MED-075, MED-077, MED-078, MED-080, MED-082, MED-088, MED-089, MED-090, MED-091, MED-093, MED-097
 - OPP: OPP-012, OPP-022, OPP-051
 - PRF: PRF-010, PRF-029
 - SDE: SDE-042

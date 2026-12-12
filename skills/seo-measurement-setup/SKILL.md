@@ -3,7 +3,7 @@ name: seo-measurement-setup
 description: Sets up and audits the measurement stack before SEO work starts, so that later results can be judged. Covers Search Console data lag and the bulk export, analytics key events, UTMs and alerts, modelled versus observed users, AI referral and self-reported AI leads, server or CDN logs for crawlers and assistants, call tracking for local businesses, and a dated change log. Use when onboarding a new site or client, before a baseline or test, after a release, or when asked "is our tracking set up right", "why does analytics show no AI bots", "how do we measure AI traffic" or "what should we track before we start".
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # SEO measurement setup
@@ -12,7 +12,7 @@ Measurement setup decides which questions a site can answer later. Most of it ca
 
 ## Knowledge
 
-Read the `measurement-and-experiments` topic of the `seo-knowledge` skill. Rule IDs in this skill point to `knowledge/<topic>.md` through their prefix (see the prefix table in the seo-knowledge skill). Every rule here has the prefix MEA. If that skill is not installed, the topic is in the `knowledge/` folder of the seo-evidence-skills repository. Use the seo-reporting and seo-experiment skills once the stack is in place.
+Read the `measurement-and-experiments` topic of the `seo-knowledge` skill. Rule IDs in this skill point to `knowledge/<topic>.md` through their prefix (see the prefix table in the seo-knowledge skill). Most rules here have the prefix MEA. Read `image-and-video-search` (MED) when Image, Video, Discover or Web multimodal traffic is in scope. If that skill is not installed, the topic is in the `knowledge/` folder of the seo-evidence-skills repository. Use the seo-reporting and seo-experiment skills once the stack is in place.
 
 ## Data you need
 
@@ -85,3 +85,4 @@ End with the blockers for the first baseline: what must work before any SEO chan
 ## Rules this skill applies
 
 - MEA: MEA-005, MEA-056, MEA-057, MEA-066, MEA-069, MEA-070, MEA-078, MEA-079, MEA-080, MEA-081
+- MED: MED-056, MED-085, MED-086, MED-087

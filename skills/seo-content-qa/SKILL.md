@@ -3,7 +3,7 @@ name: seo-content-qa
 description: Checks a draft or a live page before it is published or republished. Verifies that the reader's question is answered on the first screen, that headings, paragraphs and formats support scanning, that the page shows real effort and evidence beyond the current results, that AI-assisted text, titles, meta descriptions, structured data and alt text were fact-checked by a human, that YMYL claims had qualified review, and that the rendered page works on a phone and a desktop. Use for a pre-publish check, a content QA pass, an editorial review, "is this article ready to go live", "review this draft for SEO", "check this AI-written page", a refreshed page before republishing, or a quality gate in a content pipeline.
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # Check a page before it goes live
@@ -11,6 +11,8 @@ metadata:
 This job is the last gate before a page is published or republished. It checks whether the page answers its reader fast, shows work no other result has, holds up to a fact-check, and still reads well once rendered on a phone. The common mistake is to review the text in an editor and never look at the rendered page, or to trust AI-written titles, alt text and structured data because only the body copy was read.
 
 ## Knowledge
+
+Read `image-and-video-search` before you check images, alt text or AI images in a draft.
 
 Read from the `seo-knowledge` skill. Rule IDs in this skill point to `knowledge/<topic>.md` through their prefix (see the prefix table in the seo-knowledge skill). If that skill is not installed, the topics are in the `knowledge/` folder of the seo-evidence-skills repository.
 
@@ -76,3 +78,4 @@ Every finding carries: the topic, the rule ID, the tier in tier wording ("Google
 ## Rules this skill applies
 
 - CON: CON-002, CON-044, CON-064, CON-077, CON-078, CON-079, CON-080, CON-081, CON-082, CON-083, CON-084, CON-086, CON-087
+- MED: MED-016, MED-017, MED-018, MED-022, MED-038

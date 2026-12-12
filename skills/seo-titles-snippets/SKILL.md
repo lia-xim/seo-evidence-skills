@@ -3,7 +3,7 @@ name: seo-titles-snippets
 description: Finds pages whose Google click-through rate lags their position, and writes and tests titles, meta descriptions and snippet controls with evidence-graded rules. Covers when a CTR gap is a snippet problem and when it is a ranking or SERP feature problem, how Google builds and rewrites title links, title length and keyword placement, prices, years and freshness wording, capitals and emojis, meta descriptions, nosnippet and max-snippet, the result image and site name, and how to measure a change against control pages. Use for "write SEO titles", "optimise title tags", "meta descriptions", "low CTR", "Google rewrites my title", "should the year be in the title", "title too long", "nosnippet", "snippet test" or "does CTR affect rankings".
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # Titles and snippets
@@ -18,7 +18,9 @@ different position.
 Read from the `seo-knowledge` skill: `titles-and-snippets` before any title, description
 or snippet control change, `opportunity-sizing` for CTR by position and the gap size,
 `measurement-and-experiments` before you set a baseline or judge a test,
-`content-quality` for keyword placement, dates and AI drafts, `cannibalization` when two
+`content-quality` for keyword placement, dates and AI drafts, `image-and-video-search`
+for the preferred image, image previews, Discover headlines and YouTube titles,
+thumbnails, descriptions and chapters, `cannibalization` when two
 URLs show for the query, `local-and-international` for regional versions and Business
 Profile pages, `bottleneck-and-foundations` to decide whether snippet work is the right
 lever, and `spam-and-risk` before any grey tactic.
@@ -357,6 +359,7 @@ Hand back:
 - INT: INT-058
 - LOC: LOC-068, LOC-069
 - MEA: MEA-007, MEA-034, MEA-040, MEA-041, MEA-042, MEA-085
+- MED: MED-026, MED-027, MED-028, MED-060, MED-064, MED-065, MED-066, MED-079, MED-094, MED-096
 - OPP: OPP-029, OPP-052
 - SDE: SDE-032
 - SPM: SPM-014

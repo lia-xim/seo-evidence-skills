@@ -3,7 +3,7 @@ name: seo-site-audit
 description: Runs an evidence-graded technical and indexing audit of a website. Covers server status codes, robots.txt, search and AI crawler access, the Page indexing report status by status, canonicals and duplicates, URL bloat from facets and parameters, redirects and removed URLs, sitemaps, JavaScript rendering, mobile parity, file size limits, internal links, structured data and a security sweep. Finds what keeps pages that should rank out of the index and turns it into a short list of template-level fixes, each with rule IDs, tier and verification window. Use for "technical SEO audit", "site audit", "why are my pages not indexed", "Discovered or Crawled, currently not indexed", "check robots.txt", "canonical problems", "crawl budget", "JavaScript SEO check", "are AI crawlers blocked", a quarterly foundation check, or before and after a relaunch, CMS, CDN or hosting change.
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # Technical and indexing audit
@@ -22,7 +22,8 @@ and `technical-performance` for links and rendering, `cannibalization` and
 `content-quality` when duplicates or thin sets show up, `ai-search-and-geo` when AI
 crawlers are in scope, and `structured-data-and-entities`, `titles-and-snippets`,
 `local-and-international`, `links-and-authority` or `spam-and-risk` for the steps that
-touch them. Read `measurement-and-experiments` and `algorithm-updates-log` before you set
+touch them, and `image-and-video-search` for images, alt text, video pages and the Video
+indexing report. Read `measurement-and-experiments` and `algorithm-updates-log` before you set
 a verification window. If that skill is not installed, the topics are in the
 `knowledge/` folder of the seo-evidence-skills repository.
 
@@ -454,6 +455,7 @@ pages out comes before every other area (BOT-012).
 - LNK: LNK-019, LNK-089
 - LOC: LOC-063, LOC-070
 - MEA: MEA-011, MEA-028, MEA-078
+- MED: MED-006, MED-007, MED-008, MED-009, MED-010, MED-011, MED-012, MED-013, MED-014, MED-015, MED-016, MED-020, MED-021, MED-024, MED-027, MED-032, MED-035, MED-039, MED-040, MED-041, MED-042, MED-043, MED-044, MED-049, MED-050, MED-051, MED-055, MED-085, MED-092
 - OPP: OPP-045
 - PRF: PRF-002, PRF-006, PRF-011, PRF-014, PRF-015, PRF-016, PRF-017, PRF-018, PRF-019, PRF-020, PRF-021, PRF-025, PRF-026, PRF-030, PRF-031, PRF-032, PRF-033, PRF-034, PRF-035, PRF-036, PRF-039, PRF-040
 - SDE: SDE-004, SDE-005, SDE-010, SDE-011, SDE-012, SDE-019, SDE-029, SDE-038

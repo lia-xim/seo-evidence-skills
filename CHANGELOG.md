@@ -4,6 +4,21 @@ All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org/): a new topic or skill raises the minor
 version, a change that breaks a skill's name or file layout raises the major version.
 
+## 2.2.0 – 2026-12-12
+
+- New topic `image-and-video-search` (prefix MED, 97 rules, 107 sources): how Google
+  finds and shows images and videos (Google Images, Lens, video results, Discover,
+  YouTube and AI answers), what watch pages, image and video markup, thumbnails and
+  sitemaps need, how to measure each search type, the moves for photographers, shops,
+  media sites and video sites, and six disputes with a verdict (EXIF, AI images, text
+  on Discover images, Article markup for Discover, YouTube tags, YouTube or own hosting).
+- Eleven task skills (2.2.0) apply the MED rules: seo-strategy, seo-site-audit,
+  seo-structured-data, seo-page-speed, seo-titles-snippets, seo-content-qa,
+  seo-content-refresh, seo-ai-search, seo-measurement-setup, seo-traffic-drop and
+  seo-internal-linking. seo-knowledge (2.2.0) lists the new topic.
+- Optional plugin `crawl-foundry-seo-agent` 1.17.0: the conductor reads
+  `image-and-video-search` for photographers, shops, media sites and video sites.
+
 ## 2.1.0 – 2026-12-12
 
 - New topic `strategy-by-site-type` (prefix STR, 89 rules, 372 sources): the order of

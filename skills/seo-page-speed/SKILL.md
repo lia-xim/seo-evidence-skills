@@ -3,7 +3,7 @@ name: seo-page-speed
 description: Prioritises Core Web Vitals, rendering and page speed work from field data. Reads the Core Web Vitals report correctly, decides whether speed is a real bottleneck or a user and conversion item, ranks failing templates by traffic and distance from "good", names the fix per metric, checks that rendering, lazy loading and HTML size keep content indexable, and verifies results in field data after 28 days. Use when someone asks whether to fix Core Web Vitals, why a page fails LCP, INP or CLS, whether speed hurts rankings, what to do about a poor PageSpeed or lab score, whether a traffic drop came from a slow release, or how to plan performance work.
 license: CC-BY-4.0
 metadata:
-  version: "2.0.0"
+  version: "2.2.0"
 ---
 
 # Page speed and Core Web Vitals priorities
@@ -25,6 +25,8 @@ repository.
 - `bottleneck-and-foundations` (BOT): before you call speed the bottleneck of a site.
 - `indexing-and-crawling` (IDX): for JavaScript rendering and HTML size limits.
 - `measurement-and-experiments` (MEA): before you set the verification window.
+- `image-and-video-search` (MED): before you change image formats, lazy loading or
+  placeholders, so a speed fix does not hide images from Google.
 - `algorithm-updates-log` (UPD): when a crawler limit or a speed-related drop needs a date.
 
 ## Data you need
@@ -197,5 +199,6 @@ never as a ranking gain.
 - BOT: BOT-061
 - IDX: IDX-024, IDX-051
 - MEA: MEA-012
+- MED: MED-007, MED-008, MED-009, MED-010
 - PRF: PRF-001, PRF-002, PRF-003, PRF-004, PRF-005, PRF-006, PRF-007, PRF-008, PRF-009, PRF-010, PRF-012, PRF-013, PRF-016, PRF-018, PRF-020, PRF-021, PRF-022, PRF-023, PRF-024, PRF-025, PRF-026, PRF-027, PRF-028, PRF-029, PRF-030, PRF-038
 - UPD: UPD-035

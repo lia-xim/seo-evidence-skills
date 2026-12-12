@@ -1,10 +1,10 @@
 ---
 name: seo-knowledge
-description: Evidence-graded SEO knowledge base with 17 topics, about 1,330 rules with stable IDs, about 1,700 dated sources and a tier from A (Google states it) to D (one person's opinion) on every rule. Use before any SEO decision, recommendation or audit, to look up what Google says, what tests and practitioners show, where the two disagree, and which tactics are grey or black. Other seo-* skills read their topics from here.
+description: Evidence-graded SEO knowledge base with 18 topics, about 1,430 rules with stable IDs, about 1,800 dated sources and a tier from A (Google states it) to D (one person's opinion) on every rule. Use before any SEO decision, recommendation or audit, to look up what Google says, what tests and practitioners show, where the two disagree, and which tactics are grey or black. Other seo-* skills read their topics from here.
 license: CC-BY-4.0
 metadata:
-  last_reviewed: "2026-12-09"
-  version: "2.1.0"
+  last_reviewed: "2026-12-12"
+  version: "2.2.0"
 ---
 
 # SEO knowledge
@@ -82,6 +82,7 @@ How to weigh them:
 | [indexing-and-crawling](references/indexing-and-crawling.md) | you act on a Page indexing status, robots rule, canonical, sitemap, redirect or migration |
 | [structured-data-and-entities](references/structured-data-and-entities.md) | you add or change structured data or work on brand entity signals |
 | [technical-performance](references/technical-performance.md) | you prioritise Core Web Vitals, rendering or speed work |
+| [image-and-video-search](references/image-and-video-search.md) | you work on images, videos, YouTube or Discover, or the site is a photographer, shop, media or video site |
 | [links-and-authority](references/links-and-authority.md) | you plan link building, digital PR or a disavow |
 | [spam-and-risk](references/spam-and-risk.md) | you vet a link seller, vendor or domain, judge a competitor's sudden gains, audit a site's spam history, or before you propose any grey tactic |
 | [ai-search-and-geo](references/ai-search-and-geo.md) | you plan for AI Overviews, AI Mode or citations in ChatGPT, Perplexity, Claude, Gemini or Copilot |
@@ -106,7 +107,7 @@ example how to treat noise in small numbers or where the safety lines are).
 
 | Prefix | Topic | Prefix | Topic |
 | --- | --- | --- | --- |
-| AIS | ai-search-and-geo | MEA | measurement-and-experiments |
+| AIS | ai-search-and-geo | MED | image-and-video-search |
 | ARC | internal-linking-and-architecture | OPP | opportunity-sizing |
 | BOT | bottleneck-and-foundations | POL | update-policy |
 | CAN | cannibalization | PRF | technical-performance |
@@ -115,6 +116,7 @@ example how to treat noise in small numbers or where the safety lines are).
 | INT | search-intent-and-keyword-strategy | STR | strategy-by-site-type |
 | LNK | links-and-authority | TTL | titles-and-snippets |
 | LOC | local-and-international | UPD | algorithm-updates-log |
+| MEA | measurement-and-experiments | | |
 
 ## Gaps and contradictions
 
