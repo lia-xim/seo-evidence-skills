@@ -52,9 +52,9 @@ Before you change a page, read the knowledge topics the item names (see SEO know
    `latestNote` has reason code `rework_by_conductor` or `rework_requested_by_human`
    is a correction of your own delivery: continue on the branch or pull request the
    note names, fix what it says, and deliver to the same pull request. Claim it with `seo_manage_work` operation `claimWorkItem`
-   (`workItemId`, `expectedRevision`, and `agentId` when your dispatch named one). As a
-   team agent, skip items outside your `workTypes` (see Team agents in the ground
-   rules). If the claim fails, try the next item. Never
+   (`workItemId`, `expectedRevision`, and `agentId` when your dispatch named one, or
+   else the item's `agentId` from the agenda). As a team agent, skip items outside your
+   `workTypes` (see Team agents in the ground rules). If the claim fails, try the next item. Never
    claim through `progressWorkItem`.
 5. **Data items** (`site_audit.*`, `measurement.*`, `tracking.*`, `research.*`,
    `keywords.*`, `ai_visibility.*`, `reporting.*`, `authority.*`): do the work with the matching `seo_*` tool

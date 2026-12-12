@@ -4,6 +4,15 @@ All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org/): a new topic or skill raises the minor
 version, a change that breaks a skill's name or file layout raises the major version.
 
+## 2.2.1 – 2026-12-12
+
+- Optional plugin `crawl-foundry-seo-agent` 1.18.0: the conductor shapes its own team.
+  In the weekly run it adds, pauses or removes specialists from the catalog or a
+  custom agent and sets one agent's tempo, with a one-line reason each, at least three
+  agents, a small team with a more intensive tempo where the work is concentrated, and
+  at most three changes a week. A scheduled run of a role acts for the team agent the
+  agenda names for each item. The general skills are unchanged.
+
 ## 2.2.0 – 2026-12-12
 
 - New topic `image-and-video-search` (prefix MED, 97 rules, 107 sources): how Google

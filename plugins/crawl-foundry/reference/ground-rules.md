@@ -4,7 +4,7 @@ These rules bind every role. The role instructions only add to them.
 
 ## Playbook version
 
-Playbook version: 1.17.0
+Playbook version: 1.18.0
 
 - Crawl Foundry serves the current playbook. `getAgentSetup` and `agenda` (both
   `seo_manage_work`, free) carry it in `playbook`: `pluginVersion`, the version of
@@ -55,8 +55,12 @@ starts with one followed by a dot, read its `skills` first, and pass the same
 picks up the work the strategist created for it in its next run and runs at least
 once a day on its own schedule, so no work waits longer than a day for it.
 Crawl Foundry refuses a claim outside the agent's work types and counts the agent's
-own tempo (`mode`) on top of the workspace caps. Without an `agentId`, run the role
-as before and pass none. The limit on new pages holds for the whole team.
+own tempo (`mode`) on top of the workspace caps. Without an `agentId` (for example a
+scheduled run of the role), the `agenda` names the team agent each item belongs to in
+the item's `agentId`: for that item you are that agent (its `skills`, `instructions`
+and `agentId` in `claimWorkItem` and `reportRun`). An item without one you run as the
+role and pass none. The limit on new pages holds for the whole team. The conductor
+shapes the team itself (`manageTeam`), so read `team` fresh in every run.
 
 The roles talk to each other only through the Crawl Foundry Work Graph. Work items
 are orders, decisions are instructions and lessons, notes are hand-overs. Every work
